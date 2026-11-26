@@ -42,17 +42,17 @@ function Publicaciones() {
                 texto={
                     <>
                         <ul className='lista-publicaciones'>
-                            <li> <a href="https://latinr.org/" target="blank">LatinR 2024</a>
-                                <ul>
-                                    <li>
-                                        {es ? 'Presentación' : 'Presentation'}: "<a href="https://www.youtube.com/watch?v=L0cibLrZDY8" target="blank">{es ? "ClustMC: comparaciones múltiples basadas en conglomerados" : "ClustMC: Cluster-Based Multiple Comparisons"}</a>"
-                                    </li>
-                                </ul>
-                            </li>
-                            <li> <a href="https://sites.google.com/fcecon.unr.edu.ar/visualizaciondedatos/" target="blank">{es ? "Diplomatura en Visualización de Datos" : "Data Visualization Associate Degree"}</a> (2024)
+                            <li> <a href="https://sites.google.com/fcecon.unr.edu.ar/visualizaciondedatos/" target="blank">{es ? "Diplomatura en Visualización de Datos" : "Data Visualization Associate Degree"}</a> (2024, 2026)
                                 <ul>
                                     <li>
                                         {es ? 'Taller' : 'Workshop'}:  "{es ? "Visualización de datos textuales" : "Text Data visualization"}"
+                                    </li>
+                                </ul>
+                            </li>
+                            <li> <a href="https://2024.latinr.org/" target="blank">LatinR 2024</a>
+                                <ul>
+                                    <li>
+                                        {es ? 'Presentación' : 'Presentation'}: "<a href="https://www.youtube.com/watch?v=L0cibLrZDY8" target="blank">{es ? "ClustMC: comparaciones múltiples basadas en conglomerados" : "ClustMC: Cluster-Based Multiple Comparisons"}</a>"
                                     </li>
                                 </ul>
                             </li>

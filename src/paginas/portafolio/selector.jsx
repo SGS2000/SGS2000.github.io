@@ -25,7 +25,7 @@ function Selector() {
                 </p>
                 <p>
                     {es ? "Presentada como charla relámpago en " : "Presented as a lightning talk at "}
-                    <a href={es ? "https://latin-r.com/" : "https://latin-r.com/en/"} target="blank">LatinR 2023</a>.
+                    <a href={es ? "https://2023.latinr.org/" : "https://2023.latinr.org/en/"} target="blank">LatinR 2023</a>.
                     {es ? " La aplicación puede visitarse " : " The Shiny app can be visited "}
                     <a href="https://sgs2000.shinyapps.io/themeselector/" target="blank"> {es ? "aquí" : "here"}</a>,
                     {es ? " mientras que el código utilizado está disponible en " : " while the R code is available in "}
