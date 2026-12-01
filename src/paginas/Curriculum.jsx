@@ -30,6 +30,9 @@ import imgUCA from "../img/curriculum/curriculum-uca.jpg"
 import imgDuck from "../img/curriculum/curriculum-duckdb.png"
 import imgUCM from "../img/curriculum/curriculum-uc3m.png"
 
+//Documentos
+import tfm from "../doc/TFM_Santiago.pdf"
+
 function Curriculum() {
 
     // Idioma
@@ -186,7 +189,7 @@ function Curriculum() {
                                     <ul>
                                         <li><a href="https://www.uc3m.es/master/estadistica-ciencia-datos#programa" target="_blank" rel="noreferrer"> {es ? "Plan de Estudios" : "Academic Program"}</a></li>
                                         <li><b>{es ? "Promedio" : "Average score"}</b>: {es ? "8,4" : "8.4"} </li>
-                                        <li><b>{es ? "Tesis de maestría" : "Master thesis"}</b>: "{es ? 'Percepción de la infancia y la juventud sobre el entorno natural en Inglaterra' : 'Children and Young People’s Perception of the Natural Environment in England'}" (2026)</li>
+                                        <li><b>{es ? "Tesis de maestría" : "Master thesis"}</b>: "<a href={tfm} target="_blank" rel='noopener noreferrer'>{es ? 'Percepción de la infancia y la juventud sobre el entorno natural en Inglaterra' : 'Children and Young People’s Perception of the Natural Environment in England'}</a>" (2026)</li>
                                     </ul>
                                 </>
                             }
