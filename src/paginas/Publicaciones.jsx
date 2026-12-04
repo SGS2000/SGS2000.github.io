@@ -92,6 +92,21 @@ function Publicaciones() {
                     </>
                 }
             />
+            <TablaLista
+                titulo={<h2>{es ? 'Presentaciones en redes de comunidades de aprendizaje' : 'Presentations on learning community networks'}</h2>}
+                texto={
+                    <ul className='lista-publicaciones'>
+                        <li> <a href="https://renrosario.rbind.io" target="blank">{es ? 'Grupo R en Rosario' : 'R in Rosario User Group'}</a>
+                            <ul>
+                                <li>
+                                    {es ? 'Taller' : 'Workshop'}: "<a href="https://renrosario.rbind.io/2024/03/datos-textuales-santi/" target="blank">{es ? "Análisis de datos textuales con R" : "Textual Data Analysis with R"}</a>"
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                }
+            />
         </>
     );
 }
