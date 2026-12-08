@@ -375,6 +375,16 @@ function Curriculum() {
                                 <>
                                     <p><b>Agencia de Habilidades para el Futuro {es ? "(Agosto-Diciembre de 2021)" : "(August-December 2021)"}</b></p>
                                     <p>{es ? "Desarrollo web, HTML y CSS, JavaScript, Git y GitHub, conexión con bases de datos." : "Web development, HTML and CSS, JavaScript, Git and GitHub, connection with databases."}</p>
+                                    <p>
+                                        <b>{es ? "Proyectos:" : "Projects:"}</b>{" "}
+                                        <a href="https://github.com/SGS2000/tpintegrador" target="_blank" rel="noopener noreferrer">
+                                            {es ? "Sitio web básico con HTML, CSS y JS" : "Basic website with HTML, CSS and JS"}
+                                        </a>
+                                        {" | "}
+                                        <a href="https://sgs2000.github.io/#/portafolio/sitiophp">
+                                            {es ? "Sistema de registro de usuarios" : "User registration system"}
+                                        </a>
+                                    </p>
                                     <br></br>
                                 </>
                             }
